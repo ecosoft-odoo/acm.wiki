@@ -2,13 +2,20 @@ Welcome to the acm wiki!
 
 **Topic**
 * Agreement Templates
-  * Lease
-  * Service
+  * ACM Templates
+    * Lease
+    * Service 
 * Agreements
   * Status
     * New
     * Active
     * Cancelled
+  * Type
+    * New
+    * Extension
+    * Termination
+    * Breach
+    * Transfer
 * Agreement Form
 * Contract
 * Invoice
