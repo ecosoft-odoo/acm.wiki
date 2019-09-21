@@ -50,5 +50,23 @@ Welcome to the acm wiki!
     * Change start date, end date and repeat every
   * Transfer
     * Change partner, primary contract, start date, end date and repeat every
+* Breach Agreement
+* Cancelled Agreement
 
 ## Contract
+
+## Working Flow
+**New Agreement**
+> Agreement Template >> Create New Agreement (Status New) >> Change State to Active >> Create Contract
+
+**Extension Agreement**
+> Agreement (State Active) >> Create New Agreement (State New) >> Change State to Active >> Create Contract
+
+**Transfer**
+> Agreement (State Active) >> Create New Agreement (State New) >> Change State to Active >> Create Contract
+
+**Termination**
+> Agreement (State Active) >> Change State Agreement to Cancel and contract to inactive
+
+**Breach**
+> Agreement (State Active) >> ................
