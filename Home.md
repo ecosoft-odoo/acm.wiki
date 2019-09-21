@@ -16,19 +16,39 @@ Welcome to the acm wiki!
 * Service
 
 **Template Features**
-* Create agreement from multiple template (Criteria: Partner, Start Date, End Date, Contract Date, Repeat Every)
+* Create agreement from multiple template (Criteria: Partner and Primary Contract, Start Date, End Date, Contract Date, Repeat Every)
 
 ## Agreements
-**Agreement Status**
-* New
-* Active
-* Cancelled
+**Agreement Fields**
+* Agreement Name ??
+* Parent Agreement ??
+* Is a Template (True)
+* Agreement Type (Contract)
+* Agreement Sub-type (Lease, Service)
+* Description (สัญญาเช่าของตลาด xxxxx)
+* Partner and Primary Contract
+* Company and Primary Contact
+* Structure (Sections, Clauses) 
+* Products
+* Repeat Every
 
-**Agreement Type**
+**Agreement Types**
 * New
 * Extension
+* Transfer
 * Termination
 * Breach
-* Transfer
+
+**Agreement Status**
+* New
+* Active (New, Extension, Transfer, Breach)
+* Cancelled (Termination)
+
+**Agreement Features**
+* Recreate Agreement
+  * Extension
+    * Change start date, end date and repeat every
+  * Transfer
+    * Change partner, primary contract, start date, end date and repeat every
 
 ## Contract
