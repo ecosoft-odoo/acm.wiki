@@ -7,7 +7,7 @@ Welcome to the acm wiki!
 * Is a Template (True)
 * Agreement Type (Contract)
 * Agreement Sub-type (Lease, Service)
-* Description (สัญญาเช่าของตลาด xxxxx)
+* Description (สัญญาเช่าพื้นที่บางส่วนพร้อมสิ่งปลูกสร้างในตลาด xxx ประจำปี yyy)
 * Company and Primary Contact
 * Structure (Sections, Clauses)
 
